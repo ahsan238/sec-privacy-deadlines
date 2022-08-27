@@ -144,9 +144,9 @@
   description: ACM Annual International Conference On Mobile Computing And Networking
   year: 2023
   link: https://www.sigmobile.org/mobicom/2022/
-  deadline:
-    - "2022-8-12 23:59"
-    - "2023-3-17 23:59"
+  deadline: ["%Y-03-17 23:59"]
+  comment: Winter Deadline
+  timezone: PDT/GMT-7
   date: TBD
   place: Madrid, Spain
   tags: [SEC, NET, CONF]
