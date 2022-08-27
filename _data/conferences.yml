@@ -140,11 +140,13 @@
   tags: [SEC, CONF]
 
 # Others
-- title: MobiCom
+- name: MobiCom
   description: ACM Annual International Conference On Mobile Computing And Networking
-  year: 2022
+  year: 2023
   link: https://www.sigmobile.org/mobicom/2022/
-  deadline: '2022-03-25 23:59:59'
+  deadline:
+    - "2022-8-12 23:59"
+    - "2023-3-17 23:59"
   date: TBD
-  place: TBD
-  tags: [SEC, CONF]
+  place: Madrid, Spain
+  tags: [SEC, NET, CONF]
