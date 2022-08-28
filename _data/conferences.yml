@@ -92,7 +92,7 @@
   year: 2023
   link: https://chi2023.acm.org/
   deadline: ["2022-09-15 23:59"]
-  timezone: EST/GMT-4
+  timezone: Etc/GMT-4
   comment: Abstract deadline (title, abstract, authors, subcommittee choices, and other metadata) - Thursday September 8, 2022
   date: April 23-28
   place: Hamburg, Germany | Hybrid
@@ -103,7 +103,7 @@
   year: 2023
   link: https://cscw.acm.org/2023/
   deadline: ["2023-01-15 23:59"]
-  timezone: EST/GMT-4
+  timezone: Etc/GMT-4
   date: October 13-18
   place: Minneapolis, MN USA | Hybrid
   tags: [SEC, PRIV, CONF]
@@ -165,7 +165,7 @@
   link: https://www.sigmobile.org/mobicom/2022/
   deadline: ["2023-03-17 23:59"]
   comment: Winter Deadline
-  timezone: PDT/GMT-7
+  timezone: Etc/GMT-7
   date: TBD
   place: Madrid, Spain
   tags: [SEC, NET, CONF]
