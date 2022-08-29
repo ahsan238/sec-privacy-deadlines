@@ -194,6 +194,7 @@
 
 - name: NSDI
   description: USENIX Symposium on Networked Systems Design and Implementation
+  year: 2023
   link: https://www.usenix.org/conference/nsdi23
   deadline:
     - "2022-04-20 23:59"
@@ -205,6 +206,7 @@
 
 - name: WWW
   description: International World Wide Web Conferences
+  year: 2023
   link: https://www2023.thewebconf.org/
   deadline: ["2022-10-13 23:59"]
   timezone: Etc/GMT-4
