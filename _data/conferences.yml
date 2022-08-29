@@ -57,16 +57,6 @@
   date: "To be confirmed"
   place: San Diego, CA, USA
   tags: [SEC, CONF]
-  
-- name: CANS
-  description: International Conference on Cryptology and Network Security
-  year: 2022
-  link: https://www.cans2022.com/
-  deadline: ["2022-05-29 23:59"]
-  timezone: Etc/UTC
-  date: November 13-16
-  place: Abu Dhabi, UAE
-  tags: [SEC, CRYPTO, CONF]
 
 - name: WiSec
   description: ACM Conference on Security and Privacy in Wireless and Mobile Networks
@@ -136,18 +126,6 @@
   date: July 10-14
   place: Lausanne, Switzerland
   tags: [PRIV, CONF]
-
-# Crypto
-
-- name: Asiacrypt
-  description: International Conference on the Theory and Application of Cryptology and Information Security
-  year: 2022
-  link: https://asiacrypt.iacr.org/2022/
-  deadline: ["2022-05-27 11:59"]
-  timezone: Etc/UTC
-  date: December 5-9
-  place: Taipei, Taiwan
-  tags: [CRYPTO, CONF]
   
 
 # Networks and systems, applications

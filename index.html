@@ -21,13 +21,13 @@
           <div class="col-xs-12 col-sm-8">
             <h1>
               {{ site.title }}<br>
-              <a href="https://twitter.com/share" class="twitter-share-button" data-text="{{ site.description }}{% if site.twitter_hashtag %} #{{ site.twitter_hashtag }}{% endif %}" data-show-count="false" style="font-size:13px;">Tweet</a><script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+              <!--a> <a href="https://twitter.com/share" class="twitter-share-button" data-text="{{ site.description }}{% if site.twitter_hashtag %} #{{ site.twitter_hashtag }}{% endif %}" data-show-count="false" style="font-size:13px;">Tweet</a><script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script><-->
               <iframe src="https://ghbtns.com/github-btn.html?user={{ site.github_username }}&repo={{ site.github_repo }}&type=star&count=true" frameborder="0" scrolling="0" width="170px" height="20px"></iframe>
             </h1>
           </div>
           <div class="col-xs-12">
             {{ site.description }}
-            <p>To add/update a conference, <a target="_blank" href="//github.com/{{ site.github_username }}/{{ site.github_repo }}">send in a pull request</a>.
+            <p>To add/update a conference, <a target="_blank" href="//github.ncsu.edu/{{ site.github_username }}/{{ site.github_repo }}">send in a pull request</a>.
             <p>Last update: {{ site.time | date: "%-d %B %Y" }} 
             <div>
                 <p>
@@ -102,7 +102,9 @@
         {% endfor %}
       </div>
       <footer>
-        Maintained by <a href="https://clementfung.github.io/">Clement Fung</a>. Created by <a href="//twitter.com/{{ site.twitter_username }}">Bogdan Kulynych</a>.
+        Forked From <a href="https://github.com/sec-deadlines/sec-deadlines.github.io">Security and Privacy deadlines countdown</a>.  
+        <br />
+        Maintained by <a href="https://anupamdas.org/">Dr. Anupam Das 's</a> research group.
       </footer>
     </div>
 
@@ -112,8 +114,5 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/store.js/2.0.12/store.legacy.min.js" integrity="sha512-3yZTInL4yLU1ajnca35KTk6YE4RPHJU2y+jbhHAykE9OzMHpc2BIJghNsbkBNacIJWLLUmUkLEGPDDWrFY2zzw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <!--script src="{{ site.baseurl}}/static/js/main.js" async></script-->
     <script src="static/js/main.js" async></script>
-    {% if site.ga_id %}
-    {% include analytics.html %}
-    {% endif %}
   </body>
 </html>

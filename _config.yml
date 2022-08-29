@@ -1,14 +1,12 @@
 title: Security and Privacy Conference Deadlines
 description: Countdowns to top Security and Privacy conference deadlines.
-author: Bogdan Kulynych
+author: For Dr. Anupam Das's research group
 
 domain: "https://pages.github.ncsu.edu/zli85/sec-privacy-deadlines/"
 baseurl: ""
 
-twitter_username: hiddenmarkov
 github_username: zli85
 github_repo: sec-privacy-deadlines
-ga_id: UA-104921371-1
 
 markdown: kramdown
 
