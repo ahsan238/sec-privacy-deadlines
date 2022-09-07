@@ -108,6 +108,23 @@
   place: Nice, France
   tags: [SEC, PRIV, CONF, NET]
 
+- name: EuroS&P
+  description: IEEE European Symposium on Security and Privacy
+  year: 2023
+  link: https://www.ieee-security.org/TC/EuroSP2023/
+  deadline: ["2022-10-26 23:59"]
+  date: July 3-7
+  place: Delft, The Netherlands
+  tags: [SEC, PRIV, CONF]
+
+- name: CODASPY
+  description: ACM Conference on Data and Application Security and Privacy
+  year: 2023
+  link: http://www.codaspy.org/2023/
+  deadline: ["2022-10-10 23:59"]
+  date: April 24 - 26
+  place: Charlotte, NC, United States
+  tags: [SEC, PRIV, CONF]
 
 
 # Privacy
