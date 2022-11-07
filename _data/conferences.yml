@@ -148,6 +148,16 @@
   place: Virtual
   tags: [SEC, PRIV, CONF]
 
+- name: ICWSM
+  description: The International AAAI Conference on Web and Social Media
+  year: 2023
+  link: https://www.icwsm.org/2023/index.html/index.html
+  deadline: ["2023-1-15 11:59"]
+  timezone: AOE/GMT-12
+  date: June 5-8
+  place: LIMASSOL, CYPRUS
+  tags: [SEC, PRIV, CONF]
+
 # Privacy
 
 - name: PETS
