@@ -158,6 +158,16 @@
   place: LIMASSOL, CYPRUS
   tags: [SEC, PRIV, CONF]
 
+- name: DSN
+  description: Annual IEEE/IFIP International Conference on Dependable Systems and Networks
+  year: 2023
+  link: https://dsn2023.dei.uc.pt/
+  deadline: ["2022-12-7 11:59"]
+  timezone: AOE/GMT-12
+  date: June 27-30
+  place: Porto, Portugal
+  tags: [SEC, PRIV, CONF]
+
 # Privacy
 
 - name: PETS
