@@ -1,6 +1,7 @@
 ---
  # Security and Privacy
  
+# last updated: 2023-1-10
 - name: S&P (Oakland)
   year: 2023
   date: "May 22 – 26"
@@ -13,28 +14,33 @@
   place: San Francisco, California, USA
   tags: [SEC, PRIV, CONF]
 
+# last updated: 2023-1-10
 - name: CCS
   description: ACM Conference on Computer and Communications Security
-  year: 2022
-  link: https://www.sigsac.org/ccs/CCS2022/
+  year: 2023
+  link: https://www.sigsac.org/ccs/CCS2023/
   deadline:
-    - "2022-01-14 23:59"
-    - "2022-05-02 23:59"
-  date: "November 14-19"
-  place: Los Angeles, USA
+    - "2023-01-19 23:59"
+    - "2023-05-04 23:59"
+  timezone: AOE/GMT-12
+  date: "November 26-30"
+  place: Copenhagen, Denmark
   tags: [SEC, PRIV, CONF]
 
+# last updated: 2023-1-10
 - name: AsiaCCS
   description: ACM Asia Conference on Computer and Communications Security
-  year: 2023
-  link: https://asiaccs2023.org/
+  year: 2024
+  link: https://asiaccs2024.sutd.edu.sg/
   deadline:
-    - "2022-09-01 23:59"
-    - "2022-12-15 23:59"
-  date: "July 10-14"
-  place: Melbourne, Australia
+    - "2023-08-24 23:59"
+    - "2023-12-7 23:59"
+  timezone: AOE/GMT-12
+  date: "July 1-5"
+  place: Singapore
   tags: [SEC, PRIV, CONF]
 
+# last updated: 2023-1-10
 - name: Usenix
   description: Usenix Security Symposium
   year: 2023
@@ -43,8 +49,23 @@
     - "2022-06-07 23:59"
     - "2022-10-11 23:59"
     - "2023-02-07 23:59"
+  timezone: AOE/GMT-12
   date: "August 9-11"
   place: Anaheim, CA, USA.
+  tags: [SEC, PRIV, CONF]
+
+# last updated: 2023-1-10
+- name: Usenix
+  description: Usenix Security Symposium
+  year: 2024
+  link: https://www.usenix.org/conference/usenixsecurity24
+  deadline:
+    - "2023-06-06 23:59"
+    - "2023-10-17 23:59"
+    - "2024-02-08 23:59"
+  timezone: AOE/GMT-12
+  date: "August 14-16"
+  place: PHILADELPHIA, PA, USA
   tags: [SEC, PRIV, CONF]
 
 - name: NDSS
@@ -54,38 +75,45 @@
   deadline:
     - "2022-05-13 23:59"
     - "2022-07-29 23:59"
-  date: "To be confirmed"
+  date: "27 February – 3 March"
   place: San Diego, CA, USA
   tags: [SEC, CONF]
 
+
 - name: WiSec
   description: ACM Conference on Security and Privacy in Wireless and Mobile Networks
-  year: 2022
-  link: https://wisec2022.cs.utsa.edu/
-  deadline: ["2022-02-12 23:59"]
-  date: May 16 - May 19
-  place: San Antonio, Texas, USA
+  year: 2023
+  link: https://wisec2023.surrey.ac.uk/
+  deadline:
+    - "2023-02-17 23:59"
+  date: May 29 - June 01
+  timezone: AOE/GMT-12
+  place: Guildford, Surrey, United Kingdom
   tags: [SEC, PRIV, CONF]
 
+# last updated: 2023-1-10
 - name: SOUPS
   description: Usenix Symposium on Usable Security and Privacy
-  year: 2022
-  link: https://www.usenix.org/conference/soups2022
-  deadline: ["2022-02-17 23:59"]
-  comment: Collocated with Usenix Security; Paper registration due Feb 11 AoE.
-  date: August 7–9
-  place: Boston, USA.
+  year: 2023
+  link: https://www.usenix.org/conference/soups2023
+  deadline:
+    - "2023-02-16 23:59"
+  timezone: AOE/GMT-12
+  date: Aug 6–8
+  place: ANAHEIM, CA, USA
   tags: [SEC, PRIV, CONF]
 
+# last updated: 2023-1-10
 - name: CHI
   description: ACM Conference on Human Factors in Computing Systems
-  year: 2023
-  link: https://chi2023.acm.org/
-  deadline: ["2022-09-15 23:59"]
-  timezone: Etc/GMT-4
+  year: 2024
+  link: https://chi2024.acm.org/
+  deadline:
+    - "TBD"
+  timezone: AOE/GMT-12
   comment: Abstract deadline (title, abstract, authors, subcommittee choices, and other metadata) - Thursday September 8, 2022
-  date: April 23-28
-  place: Hamburg, Germany | Hybrid
+  date: May 11-16
+  place: Honolulu, Hawaii, USA,
   tags: [SEC, PRIV, CONF]
 
 - name: CSCW
@@ -167,6 +195,7 @@
   date: June 27-30
   place: Porto, Portugal
   tags: [SEC, PRIV, CONF]
+  # wikicfp: http://www.wikicfp.com/cfp/program?id=769
 
 # Privacy
 
@@ -190,13 +219,16 @@
 
 - name: RAID
   description: International Symposium on Research in Attacks, Intrusions and Defenses
-  year: 2022
-  link: https://raid2022.cs.ucy.ac.cy/index.html
-  deadline: ["2022-04-07 23:59"]
-  date: October 26-28
-  place: Limassol, Cyprus
+  year: 2023
+  link: https://raid2023.comp.polyu.edu.hk/index.html
+  deadline:
+    - "2023-03-23 23:59"
+  timezone: AOE/GMT-12
+  date: October 16-18
+  place: Hong Kong, China
   tags: [SEC, CONF]
 
+# last updated: 2023-1-10
 - name: ACSAC
   description: Annual Computer Security Applications Conference
   year: 2022
@@ -218,26 +250,29 @@
   place: Madrid, Spain
   tags: [SEC, NET, CONF]
 
+# last updated: 2023-1-10
 - name: MobiSys
   description: ACM International Conference on Mobile Systems, Applications, and Services
-  year: 2022
-  link: https://www.sigmobile.org/mobisys/2022/
-  deadline: ["2021-12-20 23:59"]
-  timezone: Etc/GMT-4
-  date: June 27 - July 1
-  place: Portland, Oregon USA
+  year: 2023
+  link: https://www.sigmobile.org/mobisys/2023/
+  deadline: ["2022-12-9 23:59"]
+  timezone: AOE/GMT-12
+  date: June 18 - June 22
+  place: Helsinki, Finland
   tags: [SEC, PRIV, CONF, NET]
 
+# last updated: 2023-1-10
 - name: NSDI
   description: USENIX Symposium on Networked Systems Design and Implementation
-  year: 2023
-  link: https://www.usenix.org/conference/nsdi23
+  year: 2024
+  link: https://www.usenix.org/conference/nsdi24
   deadline:
-    - "2022-04-20 23:59"
-    - "2022-09-20 23:59"
+    - "2023-4-27 23:59"
+    - "2022-9-7 23:59"
+  comment: Paper titles and abstracts due, full paper submission is one week later. CFP not published. Timezone is not sure yet.
   timezone: Etc/GMT-7
-  date: April 17–19
-  place: BOSTON, MA, USA
+  date: APRIL 16–18
+  place: SANTA CLARA, CA, USA
   tags: [SEC, PRIV, CONF, NET]
 
 - name: WWW
