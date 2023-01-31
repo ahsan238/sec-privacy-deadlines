@@ -177,11 +177,12 @@
 - name: ICWSM
   description: The International AAAI Conference on Web and Social Media
   year: 2024
-  link: https://www.icwsm.org/2023/index.html/index.html
+  link: https://waset.org/weblogs-and-social-media-conference-in-february-2024-in-buenos-aires
   deadline:
    - "2023-5-15 23:59"
    - "2023-9-15 23:59"
    - "2024-1-15 23:59"
+  comment: Website is only for information, not official
   timezone: AOE/GMT-12
   date: February 25-26
   place: Buenos Aires, Argentina
