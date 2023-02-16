@@ -42,15 +42,15 @@
 # last updated: 2023-1-10
 - name: Usenix
   description: Usenix Security Symposium
-  year: 2023
-  link: https://www.usenix.org/conference/usenixsecurity23
+  year: 2024
+  link: https://www.usenix.org/conference/usenixsecurity24
   deadline:
-    - "2022-06-07 23:59"
-    - "2022-10-11 23:59"
-    - "2023-02-07 23:59"
+    - "2023-06-06 23:59"
+    - "2023-10-17 23:59"
+    - "2024-02-08 23:59"
   timezone: AOE/GMT-12
-  date: "August 9-11"
-  place: Anaheim, CA, USA.
+  date: "AUGUST 14–16, 2024"
+  place: PHILADELPHIA, PA, USA
   tags: [SEC, PRIV, CONF]
 
 # last updated: 2023-1-10
