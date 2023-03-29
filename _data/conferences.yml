@@ -32,7 +32,7 @@
   year: 2024
   link: https://asiaccs2024.sutd.edu.sg/
   deadline:
-    - "2023-08-24 23:59"
+    - "2023-08-21 23:59"
     - "2023-12-7 23:59"
   timezone: AOE/GMT-12
   date: "July 1-5"
@@ -59,7 +59,7 @@
   link: https://www.ndss-symposium.org/ndss2024/
   deadline:
     - "2023-04-19 23:59"
-    - "2022-06-28 23:59"
+    - "2023-06-28 23:59"
   date: "26 February - 1 March"
   place: San Diego, CA, USA
   tags: [SEC, CONF]
@@ -94,7 +94,8 @@
   year: 2024
   link: https://chi2024.acm.org/
   deadline:
-    - "TBD"
+    - "2023-09-7 23:59"
+  comment: Papers remaining data submission deadline is 14 Sep 2023 \n No time district specified.
   timezone: AOE/GMT-12
   date: May 11-16
   place: Honolulu, Hawaii, USA,
@@ -198,6 +199,18 @@
   place: The Hague, The Netherlands
   tags: [SEC, CONF]
 
+- name: ACSAC
+  description: Annual Computer Security Applications Conference
+  year: 2023
+  link: https://esorics2023.org/
+  deadline:
+    - "2023-5-26  23:59"
+  comment: Abstract Registration deadline is May 22
+  timezone: AOE/GMT-12
+  date: December 4-8
+  place: Austin, Texas, USA
+  tags: [SEC, CONF]
+
 
 # Privacy
 
@@ -224,7 +237,7 @@
   year: 2023
   link: https://raid2023.comp.polyu.edu.hk/index.html
   deadline:
-    - "2023-03-23 23:59"
+    - "2023-03-29 23:59"
   timezone: AOE/GMT-12
   date: October 16-18
   place: Hong Kong, China
