@@ -4,14 +4,13 @@
 # last updated: 2023-1-10
 - name: S&P (Oakland)
   year: 2024
-  date: "May 22-24"
+  date: "May 20 – 23"
   description: IEEE Symposium on Security and Privacy
-  link: https://www.ieee-security.org/TC/SP2023
+  link: https://www.ieee-security.org/TC/SP2024
   deadline:
     - "2023-04-13 23:59"
-    - "2023-08-3 23:59"
-    - "2023-12-6 23:59"
-  timezone: AOE/GMT-12
+    - "2023-08-03 23:59"
+    - "2023-12-06 23:59"
   place: San Francisco, California, USA
   tags: [SEC, PRIV, CONF]
 
