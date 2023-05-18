@@ -229,9 +229,9 @@
   year: 2024
   link: https://www.icwsm.org/2023/index.html/
   deadline:
-   - "2023-5-15 23:59"
-   - "2023-9-15 23:59"
-   - "2024-1-15 23:59"
+   - "2023-05-15 23:59"
+   - "2023-09-15 23:59"
+   - "2024-01-15 23:59"
   comment: Website is only for information, not official
   timezone: Etc/GMT-12
   date: February 25-26
