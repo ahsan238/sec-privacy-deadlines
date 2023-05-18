@@ -265,8 +265,8 @@
   year: 2023
   link: https://pam2023.networks.imdea.org/
   deadline: ["2022-11-2 11:59"]
-  timezone: UTC/GMT+0
-  date: March 21-23
+  timezone: Etc/GMT-12
+  date: March 21 - 23
   place: Virtual
   tags: [SEC, PRIV, CONF]
 
