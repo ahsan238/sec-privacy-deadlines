@@ -40,17 +40,16 @@
   tags: [SEC, PRIV, CONF]
 
 # last updated: 2023-2-16
-- name: Usenix
-  description: Usenix Security Symposium
+- name: USENIX Security
+  description: USENIX Security Symposium
   year: 2024
   link: https://www.usenix.org/conference/usenixsecurity24
   deadline:
     - "2023-06-06 23:59"
     - "2023-10-17 23:59"
     - "2024-02-08 23:59"
-  timezone: AOE/GMT-12
-  date: "AUGUST 14–16, 2024"
-  place: PHILADELPHIA, PA, USA
+  date: "August 14-16"
+  place: Philadelphia, PA, USA
   tags: [SEC, PRIV, CONF]
 
 - name: NDSS
