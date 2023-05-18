@@ -76,6 +76,7 @@ $(function() {
   {% endif %}
   {% endfor %}
 
+  // what
   // Reorder list
   var today = moment();
   var confs = $('.conf').detach();
