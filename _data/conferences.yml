@@ -197,5 +197,78 @@
   place: Austin, Texas, USA
   tags: [CRYPTO, SEC, CONF, PRIV]
 
-# Others, less frequently updated
 
+# newly added 
+
+- name: IMC
+  description: ACM Internet Measurement Conference
+  year: 2023
+  link: https://conferences.sigcomm.org/imc/2023/
+  deadline: ["2023-05-20 23:59"]
+  timezone: Etc/GMT-12
+  comment: paper resigtration deadline, submission deadline is Friday May 26, 2023 at 11:59PM AoE (UTC-12)
+  date: October (Specific date TBA)
+  place: Montréal, Canada
+  tags: [SEC, PRIV, CONF, NET]
+
+
+- name: SIGMETRICS 
+  description: ACM SIGMETRICS conference
+  year: 2023
+  link: https://www.sigmetrics.org/sigmetrics2023/index.html
+  deadline:
+    - "2022-08-10 23:59"
+    - "2022-10-19 23:59"
+    - "2023-02-01 23:59"
+  date: June 19 - 23
+  place: Orlando, Florida, USA
+  tags: [SEC, PRIV, CONF]
+
+- name: ICWSM
+  description: The International AAAI Conference on Web and Social Media
+  year: 2024
+  link: https://www.icwsm.org/2023/index.html/
+  deadline:
+   - "2023-5-15 23:59"
+   - "2023-9-15 23:59"
+   - "2024-1-15 23:59"
+  comment: Website is only for information, not official
+  timezone: AOE/GMT-12
+  date: February 25-26
+  place: Buenos Aires, Argentina
+  tags: [SEC, PRIV, CONF]
+
+
+- name: CHI
+  description: ACM Conference on Human Factors in Computing Systems
+  year: 2024
+  link: https://chi2024.acm.org/
+  deadline:
+    - "2023-09-7 23:59"
+  comment: Papers remaining data submission deadline is 14 Sep 2023 \n No time district specified.
+  timezone: AOE/GMT-12
+  date: May 11-16
+  place: Honolulu, Hawaii, USA,
+  tags: [SEC, PRIV, CONF]
+
+- name: CSCW
+  description: ACM Conference On Computer-Supported Cooperative Work And Social Computing
+  year: 2023
+  link: https://cscw.acm.org/2023/
+  deadline: ["2023-01-15 23:59"]
+  timezone: Etc/GMT-4
+  date: October 13-18
+  place: Minneapolis, MN USA | Hybrid
+  tags: [SEC, PRIV, CONF]
+
+- name: PAM
+  description: Passive and Active Measurement Conference
+  year: 2023
+  link: https://pam2023.networks.imdea.org/
+  deadline: ["2022-11-2 11:59"]
+  timezone: UTC/GMT+0
+  date: March 21-23
+  place: Virtual
+  tags: [SEC, PRIV, CONF]
+
+# 
