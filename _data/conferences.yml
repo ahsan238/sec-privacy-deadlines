@@ -190,11 +190,11 @@
 
 - name: The Web Conference
   description: International conference on the World Wide Web
-  year: 2023
-  link: https://www2023.thewebconf.org
-  deadline: ["2022-10-06 23:59"]
-  date: April 30 - May 04
-  place: Austin, Texas, USA
+  year: 2024
+  link: https://www2024.thewebconf.org
+  deadline: ["2023-10-05 23:59"]
+  date: May 13 - May  17
+  place: Singaore
   tags: [CRYPTO, SEC, CONF, PRIV]
 
 
