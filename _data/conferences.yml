@@ -134,7 +134,7 @@
     - "%Y-05-31 23:59"
     - "%Y-08-31 23:59"
     - "%Y-11-30 23:59"
-    - "%y-02-28 23:59"
+    - "%y-02-29 23:59"
   comment: Rolling deadline every quarter
   timezone: Etc/GMT+11
   date: July 15-20
@@ -170,7 +170,7 @@
   description: The International Conference on Dependable Systems and Networks
   year: 2024
   link: https://dsn2024uq.github.io/
-  deadline: ["2024-12-07 23:59"]
+  deadline: ["2023-12-07 23:59"]
   comment: Abstract deadline on Dec 1st
   date: June 24-27
   place: Brisbane, Australia
@@ -228,13 +228,13 @@
 - name: ICWSM
   description: The International AAAI Conference on Web and Social Media
   year: 2024
-  link: https://www.icwsm.org/2023/index.html/
+  link: https://www.icwsm.org/2023/index.html/call_for_submissions.html
   deadline:
    - "2023-05-15 23:59"
    - "2023-09-15 23:59"
    - "2024-01-15 23:59"
   comment: Website is only for information, not official
-  timezone: Etc/GMT-12
+  timezone: Etc/GMT+12
   date: February 25 - 26
   place: Buenos Aires, Argentina
   tags: [SEC, PRIV, CONF]
