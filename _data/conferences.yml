@@ -83,35 +83,35 @@
   tags: [SEC, PRIV, CONF]
     
 
-- name: WiSec
-  description: ACM Conference on Security and Privacy in Wireless and Mobile Networks
-  year: 2023
-  link: https://wisec2023.surrey.ac.uk
-  deadline: 
-    - "2022-11-17 23:59"
-    - "2023-02-17 23:59"
-  date: May 29 - June 1
-  place: Guildford, Surrey, United Kingdom
-  tags: [SEC, PRIV, CONF]
+# - name: WiSec
+#   description: ACM Conference on Security and Privacy in Wireless and Mobile Networks
+#   year: 2023
+#   link: https://wisec2023.surrey.ac.uk
+#   deadline: 
+#     - "2022-11-17 23:59"
+#     - "2023-02-17 23:59"
+#   date: May 29 - June 1
+#   place: Guildford, Surrey, United Kingdom
+#   tags: [SEC, PRIV, CONF]
 
 - name: SOUPS
   description: Usenix Symposium on Usable Security and Privacy
-  year: 2023
-  link: https://www.usenix.org/conference/soups2023
-  deadline: ["2023-02-16 23:59"]
+  year: 2024
+  link: https://www.usenix.org/conference/soups2024
+  deadline: ["2024-02-16 23:59"]
   comment: Collocated with Usenix Security; Paper registration due Feb 10 AoE.
-  date: August 6–8
-  place: Anaheim, CA, USA.
+  date: August 11–13
+  place: Philadelphia, PA, USA.
   tags: [SEC, PRIV, CONF]
-
+# soups 2024 dates have not been decided at the time of this edition. putting a placeholder that aligns with deadlines consistent with the last 3 years.
 
 - name: Euro S&P
   description: IEEE European Symposium on Security and Privacy
   year: 2023
-  link: https://www.ieee-security.org/TC/EuroSP2023/
-  deadline: ["2022-10-26 23:59"]
-  date: "July 3 - 7"
-  place: Delft, The Netherlands 
+  link: https://eurosp2024.ieee-security.org/
+  deadline: ["2023-11-02 23:59"]
+  date: "July 8 - 12"
+  place: Vienna, Austria 
   tags: [SEC, PRIV, CONF]
 
 - name: ISC
@@ -168,23 +168,24 @@
 
 - name: DSN
   description: The International Conference on Dependable Systems and Networks
-  year: 2023
-  link: https://dsn2023.dei.uc.pt/
-  deadline: ["2022-12-07 23:59"]
+  year: 2024
+  link: https://dsn2024uq.github.io/
+  deadline: ["2024-12-07 23:59"]
   comment: Abstract deadline on Dec 1st
-  date: June 27-30
-  place: Porto, Portugal
+  date: June 24-27
+  place: Brisbane, Australia
   tags: [SEC, CONF]
+# dsn 2024 dates have not been decided at the time of this edition. putting a placeholder that aligns with deadlines consistent with the last 3 years.
 
 
-- name: CODASPY
-  description: ACM Conference on Data and Application Security and Privacy
-  year: 2023
-  link: http://www.codaspy.org/2023/
-  deadline: ["2022-10-17 23:59"]
-  date: April 24-26
-  place: Charlotte, NC, USA
-  tags: [CRYPTO, SEC, CONF, PRIV]
+# - name: CODASPY
+#   description: ACM Conference on Data and Application Security and Privacy
+#   year: 2023
+#   link: http://www.codaspy.org/2023/
+#   deadline: ["2022-10-17 23:59"]
+#   date: April 24-26
+#   place: Charlotte, NC, USA
+#   tags: [CRYPTO, SEC, CONF, PRIV]
 
 
 
@@ -207,21 +208,21 @@
   deadline: ["2023-05-26 23:59"]
   timezone: Etc/GMT-12
   comment: paper resigtration deadline, submission deadline is Friday May 26, 2023 at 11:59PM AoE (UTC-12)
-  date: October (Specific date TBA)
+  date: October 24 - 26
   place: Montréal, Canada
   tags: [SEC, PRIV, CONF, NET]
 
 
 - name: SIGMETRICS 
   description: ACM SIGMETRICS conference
-  year: 2023
-  link: https://www.sigmetrics.org/sigmetrics2023/index.html
+  year: 2024
+  link: https://www.sigmetrics.org/sigmetrics2024/
   deadline:
-    - "2022-08-10 23:59"
-    - "2022-10-19 23:59"
-    - "2023-02-01 23:59"
-  date: June 19 - 23
-  place: Orlando, Florida, USA
+    - "2023-08-02 23:59"
+    - "2023-10-04 23:59"
+    - "2024-01-24 23:59"
+  date: June 10 - 14
+  place: Venic, Italy
   tags: [SEC, PRIV, CONF]
 
 - name: ICWSM
@@ -260,14 +261,14 @@
   place: Minneapolis, MN USA | Hybrid
   tags: [SEC, PRIV, CONF]
 
-- name: PAM
-  description: Passive and Active Measurement Conference
-  year: 2023
-  link: https://pam2023.networks.imdea.org/
-  deadline: ["2022-11-02 11:59"]
-  timezone: Etc/GMT-12
-  date: March 21 - 23
-  place: Virtual
-  tags: [SEC, PRIV, CONF]
+# - name: PAM
+#   description: Passive and Active Measurement Conference
+#   year: 2023
+#   link: https://pam2023.networks.imdea.org/
+#   deadline: ["2022-11-02 11:59"]
+#   timezone: Etc/GMT-12
+#   date: March 21 - 23
+#   place: Virtual
+#   tags: [SEC, PRIV, CONF]
 
 # 
