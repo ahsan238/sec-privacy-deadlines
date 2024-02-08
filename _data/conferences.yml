@@ -15,7 +15,7 @@
 
 - name: CCS
   description: ACM Conference on Computer and Communications Security
-  year: 2023
+  year: 2024
   link: https://www.sigsac.org/ccs/CCS2024/call-for/call-for-papers.html
   deadline:
     - "2024-01-28 23:59"
@@ -66,7 +66,7 @@
     - "2024-09-20 23:59"
     - "2025-01-15 23:59"
   date: "July 1-5"
-  place: Hanai, Vietnam
+  place: Hanoi, Vietnam
   tags: [SEC, PRIV, CONF]
   
 - name: CSF
