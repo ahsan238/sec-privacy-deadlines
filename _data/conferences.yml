@@ -157,12 +157,12 @@
 
 - name: ACSAC
   description: Annual Computer Security Applications Conference
-  year: 2023
-  link: https://www.acsac.org/2023/
-  deadline: ["2023-05-26 23:59"]
-  comment: Abstract deadline on May 22nd
-  date: Dec 4-8
-  place: Austin, TX, USA
+  year: 2024
+  link: https://www.acsac.org
+  deadline: ["2024-05-26 23:59"]
+  comment: Abstract deadline on May 26nd
+  date: Dec 9-13
+  place: Waikiki, Hawaii, USA
   tags: [SEC, CONF]
 
 - name: DSN
@@ -204,7 +204,7 @@
   description: ACM Internet Measurement Conference
   year: 2024
   link: https://conferences.sigcomm.org/imc/2024/
-  deadline: ["2024-02-28 23:59"]
+  deadline: ["2024-05-08 23:59"]
   timezone: Etc/GMT-12
   comment: paper resigtration deadline, submission deadline is Friday May 26, 2023 at 11:59PM AoE (UTC-12)
   date: November 4 - 6
