@@ -197,13 +197,14 @@
 
 
 - name: The Web Conference
-  description: International conference on the World Wide Web
-  year: 2024
-  link: https://www2024.thewebconf.org
-  deadline: ["2023-10-05 23:59"]
-  date: May 13 - May  17
-  place: Singaore
-  tags: [CRYPTO, SEC, CONF, PRIV]
+  description: International Conference on the World Wide Web
+  year: 2025
+  link: https://www2025.thewebconf.org
+  deadline: ["2024-10-14 23:59"]
+  comment: Abstract deadline Oct 7 AoE.
+  date: April 28 - May 02
+  place: Sydney, Australia
+  tags: [SEC, CONF, PRIV]
 
 
 # newly added 
@@ -222,40 +223,40 @@
 
 - name: SIGMETRICS 
   description: ACM SIGMETRICS conference
-  year: 2024
-  link: https://www.sigmetrics.org/sigmetrics2024/
+  year: 2025
+  link: http://www.sigmetrics.org/sigmetrics2025/
   deadline:
-    - "2023-08-02 23:59"
-    - "2023-10-04 23:59"
-    - "2024-01-24 23:59"
-  date: June 10 - 14
-  place: Venic, Italy
+    - "2024-07-31 23:59"
+    - "2024-10-02 23:59"
+    - "2025-01-15 23:59"
+  date: June 9 - 13
+  place: Stony Brook, New York, USA
   tags: [SEC, PRIV, CONF]
 
 - name: ICWSM
   description: The International AAAI Conference on Web and Social Media
-  year: 2024
-  link: https://www.icwsm.org/2023/index.html/call_for_submissions.html
+  year: 2025
+  link: https://www.icwsm.org/2025/
   deadline:
-   - "2023-05-15 23:59"
-   - "2023-09-15 23:59"
-   - "2024-01-15 23:59"
+   - "2024-05-15 23:59"
+   - "2024-09-15 23:59"
+   - "2025-01-15 23:59"
   comment: Website is only for information, not official
   timezone: Etc/GMT+12
-  date: February 25 - 26
-  place: Buenos Aires, Argentina
+  date: June 23 - 26
+  place: Copenhagen, Denmark
   tags: [SEC, PRIV, CONF]
 
 
 - name: CHI
   description: ACM Conference on Human Factors in Computing Systems
-  year: 2024
-  link: https://chi2024.acm.org/
-  deadline: ["2023-09-07 23:59"]
+  year: 2025
+  link: https://chi2025.acm.org
+  deadline: ["2024-09-05 23:59"]
   comment: Papers remainsing data submission deadline is 14 Sep 2023 \n No time district specified.
   timezone: Etc/GMT-12
-  date: May 11 - 16
-  place: Honolulu, Hawaii, USA,
+  date: April 26 - May 1
+  place: Yokohoma, Japan
   tags: [SEC, PRIV, CONF]
 
 - name: CSCW
