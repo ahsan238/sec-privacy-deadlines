@@ -251,11 +251,11 @@
 
 - name: CSCW
   description: ACM Conference On Computer-Supported Cooperative Work And Social Computing
-  year: 2023
-  link: https://cscw.acm.org/2023/
-  deadline: ["2023-01-15 23:59"]
+  year: 2025
+  link: https://cscw.acm.org/2025/
+  deadline: ["2024-10-29 23:59"]
   timezone: Etc/GMT-4
-  date: October 13-18
+  date: October
   place: Minneapolis, MN USA | Hybrid
   tags: [SEC, PRIV, CONF]
 
