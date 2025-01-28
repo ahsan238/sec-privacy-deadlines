@@ -3,13 +3,13 @@
  # Security and Privacy
 
 - name: S&P (Oakland)
-  year: 2025
-  date: "May 20 – 23"
+  year: 2026
+  date: "May 18 – 21"
   description: IEEE Symposium on Security and Privacy
-  link: https://sp2025.ieee-security.org/cfpapers.html
+  link: https://sp2026.ieee-security.org/cfpapers.html
   deadline:
-    - "2024-06-06 23:59"
-    - "2024-11-14 23:59"
+    - "2025-06-05 23:59"
+    - "2025-11-13 23:59"
   place: San Francisco, California, USA
   tags: [SEC, PRIV, CONF]
 
@@ -48,13 +48,13 @@
 
 - name: ESORICS
   description: European Symposium on Research in Computer Security
-  year: 2024
-  link: https://esorics2024.org/
+  year: 2025
+  link: https://esorics2025.sciencesconf.org/
   deadline: 
-    - "2024-01-08 23:59"
-    - "2024-04-19 23:59"
-  date: September 16-20
-  place: Bydgoszcz, Poland
+    - "2024-01-10 23:59"
+    - "2024-04-22 23:59"
+  date: September 22-26
+  place: Toulouse, France
   tags: [SEC, PRIV, CONF]
 
 - name: ASIACCS
@@ -94,14 +94,13 @@
 
 - name: SOUPS
   description: Usenix Symposium on Usable Security and Privacy
-  year: 2024
-  link: https://www.usenix.org/conference/soups2024
-  deadline: ["2024-02-16 23:59"]
-  comment: Collocated with Usenix Security; Paper registration due Feb 10 AoE.
-  date: August 11–13
-  place: Philadelphia, PA, USA.
+  year: 2025
+  link: https://www.usenix.org/conference/soups2025
+  deadline: ["2024-02-13 23:59"]
+  comment: Collocated with Usenix Security; Paper registration due Feb 06 AoE.
+  date: August 10 - 12
+  place: Seattle, WA, USA
   tags: [SEC, PRIV, CONF]
-# soups 2024 dates have not been decided at the time of this edition. putting a placeholder that aligns with deadlines consistent with the last 3 years.
 
 - name: Euro S&P
   description: IEEE European Symposium on Security and Privacy
