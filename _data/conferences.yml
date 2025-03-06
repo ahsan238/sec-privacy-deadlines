@@ -24,7 +24,7 @@
   place: Taipei, Taiwan
   tags: [SEC, PRIV, CONF]
 
-  - name: USENIX Security
+- name: USENIX Security
   description: USENIX Security Symposium
   year: 2025
   link: https://www.usenix.org/conference/usenixsecurity25
@@ -46,7 +46,7 @@
   place: San Diego, CA, USA
   tags: [SEC, PRIV, CONF, TOP4]
 
-  - name: ESORICS
+- name: ESORICS
   description: European Symposium on Research in Computer Security
   year: 2025
   link: https://esorics2025.sciencesconf.org/
@@ -81,7 +81,7 @@
   tags: [SEC, PRIV, CONF]
     
 
-  - name: WiSec
+- name: WiSec
   description: ACM Conference on Security and Privacy in Wireless and Mobile Networks 
   year: 2025
   link: https://wisec2025.gmu.edu/
