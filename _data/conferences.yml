@@ -112,7 +112,7 @@
   place: Venice, Italy 
   tags: [SEC, PRIV, CONF]
 
-  - name: ISC
+- name: ISC
   description: Information Security Conference
   year: 2025
   link: https://isc25.skku.edu/
