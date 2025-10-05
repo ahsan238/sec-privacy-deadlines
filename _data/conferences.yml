@@ -72,26 +72,26 @@
   
 - name: CSF
   description: IEEE Computer Security Foundations Symposium
-  year: 2025
-  link: https://www.ieee-security.org/TC/CSF2025/
+  year: 2026
+  link: https://www.ieee-security.org/TC/CSF2026/
   deadline:
-    - "2024-05-28 23:59"
-    - "2024-10-01 23:59"
-    - "2025-02-04 23:59"
-  date: July
-  place: Santa Cruz, CA, USA
+    - "2025-07-24 23:59"
+    - "2025-10-09 23:59"
+    - "2026-01-29 23:59"
+  date: July 26-29
+  place: Lisbon, Portugal
   tags: [SEC, PRIV, CONF]
     
 
 - name: WiSec
-  description: ACM Conference on Security and Privacy in Wireless and Mobile Networks 
-  year: 2025
-  link: https://wisec2025.gmu.edu/
+  description: ACM Conference on Security and Privacy in Wireless and Mobile Networks
+  year: 2026
+  link: https://wisec26.events.cispa.de/
   deadline:
-    - "2024-11-21 23:59"
-    - "2025-03-16 23:59"
+    - "2025-11-18 23:59"
+    - "2026-03-03 23:59"
   date: June 30 - July 3
-  place: Arlington, Virginia, USA
+  place: Saarbrücken, Germany
   tags: [SEC, PRIV, CONF]
 
 - name: SOUPS
@@ -104,14 +104,24 @@
   place: Seattle, WA, USA
   tags: [SEC, PRIV, CONF]
 
+- name: EuroUSEC
+  description: European Symposium on Usable Security
+  year: 2025
+  link: https://eurousec2025.cis.strath.ac.uk/
+  deadline: ["2025-05-09 23:59"]
+  comment: Paper registration due May 5th AoE
+  date: September 10-September 11
+  place: Manchester, UK
+  tags: [SEC, PRIV, CONF]
+
 - name: Euro S&P
   description: IEEE European Symposium on Security and Privacy
-  year: 2025
-  comment: Abstract registration October 21st AoE (firm).
-  link: https://eurosp2025.ieee-security.org/
-  deadline: ["2024-10-24 23:59"]
-  date: "June 30 - July 4"
-  place: Venice, Italy 
+  year: 2026
+  comment: Abstract registration required (1 week before deadline AoE).
+  link: https://eurosp2026.ieee-security.org/
+  deadline: ["2025-11-20 23:59"]
+  date: "July 6 - 10"
+  place: Lisbon, Portugal
   tags: [SEC, PRIV, CONF]
 
 - name: ISC
@@ -122,6 +132,16 @@
   date: October 20-22
   place: Seoul, South Korea
   tags: [SEC, PRIV, CONF]
+
+- name: Sensors S&P
+  description: Second International Workshop on Security and Privacy of Sensing Systems
+  year: 2025
+  link: https://emtechlab.github.io/sensors-security-privacy-workshop/
+  deadline: ["2025-02-08 23:59"]
+  date: May 6
+  comment: Co-located with Sensys at Cyber-Physical Systems and Internet-of-Things Week
+  place: Irvine, USA
+  tags: [SEC, PRIV, SHOP]
 
 - name: TrustCom
   description: International Conference on Trust, Security and Privacy in Computing and Communications
@@ -137,16 +157,16 @@
 
 - name: PETS
   description: Privacy Enhancing Technologies Symposium
-  year: 2025
-  link: https://www.petsymposium.org/cfp25.php
+  year: 2026
+  link: https://www.petsymposium.org/cfp26.php
   deadline:
     - "%Y-05-31 23:59"
     - "%Y-08-31 23:59"
     - "%Y-11-30 23:59"
     - "%y-02-28 23:59"
   comment: Rolling deadline every quarter
-  date: July 14-19
-  place: Washington, DC
+  date: July 20-25
+  place: Calgary, Canada
   tags: [PRIV, CONF]
 
 
@@ -159,52 +179,52 @@
   description: International Symposium on Research in Attacks, Intrusions and Defenses
   year: 2025
   link: https://raid2025.github.io
-  deadline: ["2025-04-17 23:59"]
+  deadline: ["2025-04-24 23:59"]
   date: October 19-22
   place: Gold Coast, Australia
   tags: [SEC, CONF]
 
 - name: ACSAC
   description: Annual Computer Security Applications Conference
-  year: 2024
-  link: https://www.acsac.org
-  deadline: ["2024-05-26 23:59"]
-  comment: Abstract deadline on May 26nd
+  year: 2025
+  link: https://www.acsac.org/2025/submissions/papers/
+  deadline: ["2025-05-30 23:59"]
   date: Dec 9-13
-  place: Waikiki, Hawaii, USA
+  place: Honolulu, Hawaii, USA
   tags: [SEC, CONF]
 
 - name: DSN
   description: The International Conference on Dependable Systems and Networks
-  year: 2025
-  link: https://dsn2025.github.io/
-  deadline: ["2024-12-04 23:59"]
-  comment: Abstract deadline on Dec 1st
-  date: June 23-26
-  place: Naples, Italy
+  year: 2026
+  link: https://dsn2026.github.io/
+  deadline: ["2025-12-04 23:59"]
+  comment: Abstract registration required (1 week before deadline AoE).
+  date: June 22-25
+  place: Charlotte, NC, USA
   tags: [SEC, CONF]
 # dsn 2024 deadline have not been decided at the time of this edition. putting a placeholder that aligns with deadlines consistent with the last 3 years.
 
 
-# - name: CODASPY
-#   description: ACM Conference on Data and Application Security and Privacy
-#   year: 2023
-#   link: http://www.codaspy.org/2023/
-#   deadline: ["2022-10-17 23:59"]
-#   date: April 24-26
-#   place: Charlotte, NC, USA
-#   tags: [CRYPTO, SEC, CONF, PRIV]
+- name: CODASPY
+  description: ACM Conference on Data and Application Security and Privacy
+  year: 2025
+  link: http://www.codaspy.org/2025/
+  deadline: ["2024-12-06 23:59"]
+  comment: Abstract deadline December 1 AoE.
+  date: June 4-6
+  place: Pittsburgh, PA, USA
+  tags: [CRYPTO, SEC, CONF, PRIV]
 
 
 
 - name: The Web Conference
   description: International Conference on the World Wide Web
-  year: 2025
-  link: https://www2025.thewebconf.org
-  deadline: ["2024-10-14 23:59"]
-  comment: Abstract deadline Oct 7 AoE.
-  date: April 28 - May 02
-  place: Sydney, Australia
+  year: 2026
+  link: https://www2026.thewebconf.org
+  deadline: ["2025-10-07 23:59"]
+  comment: Abstract deadline September 30 AoE.
+  date: April 13-17
+  place: Dubai, United Arab Emirates
   tags: [SEC, CONF, PRIV]
 
 
@@ -251,13 +271,13 @@
 
 - name: CHI
   description: ACM Conference on Human Factors in Computing Systems
-  year: 2025
-  link: https://chi2025.acm.org
-  deadline: ["2024-09-05 23:59"]
-  comment: Papers remainsing data submission deadline is 14 Sep 2023 \n No time district specified.
+  year: 2026
+  link: https://chi2026.acm.org/
+  deadline: ["2025-09-04 23:59"]
+  comment: Papers remaining data submission deadline is 11 Sep 2025 \n No time district specified.
   timezone: Etc/GMT-12
-  date: April 26 - May 1
-  place: Yokohoma, Japan
+  date: 13–17 April
+  place: Barcelona, Spain
   tags: [SEC, PRIV, CONF]
 
 - name: CSCW
